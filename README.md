@@ -7,6 +7,7 @@ Repositório de módulos Terraform reutilizáveis para AWS.
 | Módulo | Descrição |
 |--------|-----------|
 | [s3-bucket](modules/s3-bucket) | Bucket S3 com todas as configurações, padrões da AWS |
+| [efs](modules/efs) | Elastic File System (EFS) com mount targets, access points, ciclo de vida, backup e replicação |
 
 ## Como consumir
 
